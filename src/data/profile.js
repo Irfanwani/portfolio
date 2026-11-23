@@ -36,7 +36,7 @@ export const profile = {
   twitterHandle: "Irfan__wani",
   site: "https://irfanwani.dev",
   resume:
-    "https://drive.google.com/file/d/1bAGv636a9BxP4Hpr4t2F3tplMQHP70EZ/view?usp=sharing",
+    "https://drive.google.com/file/d/1LnvvNFGWVsqRv0ty_JZRkFlR551XV0WY/view?usp=sharing",
   /**
    * One Play Console account, owned by Irfan: "Appshop Co.". All five apps
    * below are personal projects published through it — there is no second,
@@ -398,6 +398,70 @@ export const projects = [
 
   {
     rank: 4,
+    id: "oriel",
+    name: "Oriel",
+    tagline: "Auto-tiling window manager for macOS",
+    description:
+      "A calmer desktop for macOS: native auto-tiling with Bento layouts, scenes, app rules, Overview, Focus and CLI automation. Built with AppKit and SwiftUI, no account, no telemetry.",
+    tech: ["Swift", "SwiftUI", "AppKit", "macOS", "Window Manager"],
+    metric: "NATIVE MACOS APP",
+    accent: "cyan",
+    live: false,
+    private: false,
+    stars: 2,
+    links: [
+      {
+        label: "Website",
+        href: "https://irfanwani.github.io/oriel/",
+        icon: "external",
+      },
+      {
+        label: "Source",
+        href: "https://github.com/Irfanwani/oriel",
+        icon: "github",
+      },
+    ],
+    highlights: [
+      "Auto-tiling with Bento, grid, columns, rows and side layouts",
+      "Scenes, Overview and Focus modes for window management",
+      "CLI and oriel:// URL API for layout automation",
+    ],
+  },
+
+  {
+    rank: 5,
+    id: "mac-storage-dashboard",
+    name: "Mac Storage Dashboard",
+    tagline: "Local, privacy-friendly macOS disk cleaner",
+    description:
+      "A local dashboard that maps your whole Mac's disk, classifies reclaimable space into safe to remove vs review first, and lets you clean up with full control — everything runs on your machine.",
+    tech: ["Python", "macOS", "Dashboard", "Storage Management"],
+    metric: "LOCAL & PRIVATE",
+    accent: "amber",
+    live: false,
+    private: false,
+    stars: 2,
+    links: [
+      {
+        label: "Website",
+        href: "https://irfanwani.github.io/mac-storage-dashboard/",
+        icon: "external",
+      },
+      {
+        label: "Source",
+        href: "https://github.com/Irfanwani/mac-storage-dashboard",
+        icon: "github",
+      },
+    ],
+    highlights: [
+      "Treemap of disk usage with zoomable tiles",
+      "Safe vs review-first reclaimable space classification",
+      "In-app deletion with confirmation guard rails",
+    ],
+  },
+
+  {
+    rank: 6,
     id: "system-design-simulator",
     name: "System Design Simulator",
     tagline: "Compose distributed systems in 3D and watch them fail",
@@ -429,7 +493,7 @@ export const projects = [
   },
 
   {
-    rank: 5,
+    rank: 7,
     id: "frejun-dialer",
     name: "FreJun Dialer",
     tagline: "In-app voice calling on a live VoIP platform",
@@ -468,7 +532,7 @@ export const projects = [
   },
 
   {
-    rank: 6,
+    rank: 8,
     id: "work-presence",
     name: "work-presence",
     tagline: "Turn a repo into an evidence-backed blog across 5 platforms",
@@ -494,39 +558,7 @@ export const projects = [
   },
 
   {
-    rank: 7,
-    id: "bottom-sheet",
-    name: "@irfanwani/react-native-bottom-sheet",
-    tagline: "Bottom-sheet component — published to npm",
-    description:
-      "An animated bottom-sheet component for React Native, published to npm and used as a drop-in dependency. The most-starred repository on the profile and the only project released as a public package under my own scope.",
-    tech: ["React Native", "TypeScript", "Animated", "npm"],
-    metric: "ON NPM \u00b7 3\u2605",
-    accent: "cyan",
-    live: false,
-    private: false,
-    stars: 3,
-    links: [
-      {
-        label: "Source",
-        href: "https://github.com/Irfanwani/bottomsheet",
-        icon: "github",
-      },
-      {
-        label: "npm",
-        href: "https://www.npmjs.com/package/@irfanwani/react-native-bottom-sheet",
-        icon: "external",
-      },
-    ],
-    highlights: [
-      "Published as a consumable npm package",
-      "Draggable sheet with animated transitions",
-      "Most-starred repository on the profile",
-    ],
-  },
-
-  {
-    rank: 8,
+    rank: 9,
     id: "barbershop",
     name: "Barbershop Platform",
     tagline: "Full-stack booking app — React Native client, Django API",
@@ -539,13 +571,13 @@ export const projects = [
     private: false,
     links: [
       {
-        label: "App",
-        href: "https://github.com/Irfanwani/barbershopui",
-        icon: "github",
+        label: "Website",
+        href: "https://irfanwani.github.io/barbershop/",
+        icon: "external",
       },
       {
-        label: "API",
-        href: "https://github.com/Irfanwani/barbershopbackend",
+        label: "Source",
+        href: "https://github.com/Irfanwani/barbershop",
         icon: "github",
       },
     ],
@@ -553,37 +585,6 @@ export const projects = [
       "Two-sided React Native app for providers and customers",
       "Django REST backend handling bookings and availability",
       "Largest single project on the profile by codebase volume",
-    ],
-  },
-
-  {
-    rank: 9,
-    id: "kashmiri-wedding-tracker",
-    name: "Kashmiri Wedding Tracker",
-    tagline: "Expo app for wedding logistics, guests and expenses",
-    description:
-      "A lightweight Expo React Native app for planning Kashmiri weddings: wedding details, guest families and expenses in one place, with a wedding-themed interface and fully local on-device storage.",
-    tech: ["React Native", "Expo", "JavaScript", "Local Storage"],
-    metric: "MOBILE APP",
-    accent: "lime",
-    live: false,
-    private: false,
-    links: [
-      {
-        label: "Play Store",
-        href: "https://play.google.com/store/apps/details?id=com.appshop.kashmiriweddingtracker",
-        icon: "play",
-      },
-      {
-        label: "Source",
-        href: "https://github.com/Irfanwani/kashmiri-wedding-tracker",
-        icon: "github",
-      },
-    ],
-    highlights: [
-      "Wedding details, guest families and expense tracking",
-      "Wedding-themed UI built with Expo",
-      "Offline-first — all data stored on the device",
     ],
   },
 ];
