@@ -462,6 +462,32 @@ export const projects = [
 
   {
     rank: 6,
+    id: "kopru",
+    name: "Köprü",
+    tagline: "Live English ⇄ Türkçe call translator for macOS",
+    description:
+      "A native macOS app that sits beside your phone during a call: it continuously listens to the speaker audio, works out whether each utterance is English or Türkçe on its own, and translates every line in both directions in real time. Everything runs on-device with Apple's Speech and Translation frameworks — no buttons, no accounts, no API keys.",
+    tech: ["Swift", "SwiftUI", "Speech", "Translation", "macOS"],
+    metric: "ON-DEVICE · REAL-TIME",
+    accent: "violet",
+    live: false,
+    private: false,
+    links: [
+      {
+        label: "Source",
+        href: "https://github.com/Irfanwani/kopru",
+        icon: "github",
+      },
+    ],
+    highlights: [
+      "Automatic English/Türkçe detection per utterance",
+      "Real-time two-way translation, fully on-device",
+      "Hands-free continuous listening with live previews",
+    ],
+  },
+
+  {
+    rank: 7,
     id: "system-design-simulator",
     name: "System Design Simulator",
     tagline: "Compose distributed systems in 3D and watch them fail",
@@ -493,7 +519,7 @@ export const projects = [
   },
 
   {
-    rank: 7,
+    rank: 8,
     id: "frejun-dialer",
     name: "FreJun Dialer",
     tagline: "In-app voice calling on a live VoIP platform",
@@ -532,7 +558,7 @@ export const projects = [
   },
 
   {
-    rank: 8,
+    rank: 9,
     id: "work-presence",
     name: "work-presence",
     tagline: "Turn a repo into an evidence-backed blog across 5 platforms",
@@ -558,7 +584,7 @@ export const projects = [
   },
 
   {
-    rank: 9,
+    rank: 10,
     id: "barbershop",
     name: "Barbershop Platform",
     tagline: "Full-stack booking app — React Native client, Django API",
